@@ -23,14 +23,14 @@ const Solution: React.FC = () => {
   ];
 
   return (
-    <section id="solucao" className="py-24 bg-white">
+    <section id="solucao" className="py-24 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="lg:grid lg:grid-cols-2 gap-20 items-center">
-          <div className="relative order-2 lg:order-1">
-            <img 
-              src="https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&q=80&w=1000" 
-              alt="Engenheiro trabalhando em obra" 
-              className="rounded-3xl shadow-2xl relative z-10"
+        <div className="flex flex-col lg:grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+          <div className="relative order-2 lg:order-1 w-full">
+            <img
+              src="https://images.unsplash.com/photo-1541976590-713941681591?auto=format&fit=crop&q=80&w=1000"
+              alt="Engenheiro trabalhando em obra"
+              className="w-full h-auto rounded-3xl shadow-2xl relative z-10"
             />
             <div className="absolute -top-10 -right-10 w-64 h-64 bg-blue-50 rounded-full -z-0"></div>
             <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-slate-100 rounded-full -z-0"></div>
@@ -43,7 +43,7 @@ const Solution: React.FC = () => {
             <p className="text-lg text-slate-600 mb-10 font-light">
               Aqui, você conta com um engenheiro civil que tira o peso das decisões técnicas dos seus ombros.
             </p>
-            
+
             <div className="space-y-6 mb-12">
               {solutions.map((item, idx) => (
                 <div key={idx} className="flex items-center gap-4 p-4 rounded-xl bg-slate-50 border border-slate-100">
